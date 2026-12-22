@@ -1,0 +1,1216 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<meta name="description" content="Shoukat Sons — the oldest firm of stationery in Pakistan, since 1951, Urdu Bazar Lahore. Now with a Bulk Quote form: schools, offices and retailers submit their full stationery list and quantities in one form." />
+<link rel="icon" href="data:," />
+<title>Shoukat Sons — Stationery Store + Bulk Quote | Since 1951</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --white:#FFFFFF; --soft:#F7F7F5; --yellow-soft:#FFF6D6;
+    --ink:#191919; --ink-soft:#3D3D3D; --muted:#6B6B6B;
+    --yellow:#FFC400; --yellow-deep:#E0A800;
+    --red:#D92323; --red-dark:#B51B1B;
+    --line:#E7E5DE; --line-strong:#D5D2C7;
+    --green:#177245; --green-dark:#0F5C36;
+    --radius:12px;
+    --shadow:0 18px 44px -20px rgba(25,25,25,.28);
+    --shadow-sm:0 8px 24px -12px rgba(25,25,25,.22);
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0; background:var(--white); color:var(--ink);
+    font-family:"Public Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px; line-height:1.55; -webkit-font-smoothing:antialiased;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));
+  }
+  ::selection{background:var(--yellow); color:var(--ink)}
+  h1,h2,h3{font-family:"Archivo",system-ui,sans-serif; font-weight:700; line-height:1.15; margin:0}
+  p{margin:0}
+  a{color:inherit}
+  button{font:inherit; cursor:pointer}
+  input,select,textarea{font:inherit}
+  .wrap{max-width:1220px; margin:0 auto; padding:0 24px}
+  section{scroll-margin-top:150px}
+
+  .btn{
+    display:inline-flex; align-items:center; justify-content:center; gap:9px;
+    min-height:48px; padding:12px 24px; border-radius:8px; border:1.5px solid transparent;
+    font-weight:700; font-size:15.5px; text-decoration:none;
+    transition:background .18s ease, border-color .18s ease, transform .12s ease;
+  }
+  .btn:active{transform:translateY(1px)}
+  .btn svg{width:18px; height:18px; flex:none}
+  .btn-red{background:var(--red); color:#fff}
+  .btn-red:hover{background:var(--red-dark)}
+  .btn-yellow{background:var(--yellow); color:var(--ink)}
+  .btn-yellow:hover{background:#FFD02E}
+  .btn-dark{background:var(--ink); color:#fff}
+  .btn-dark:hover{background:#000}
+  .btn-outline{border-color:var(--line-strong); color:var(--ink); background:#fff}
+  .btn-outline:hover{border-color:var(--ink)}
+  .btn-sm{min-height:44px; padding:9px 18px; font-size:14.5px}
+
+  /* ---------- announcement bar (their existing offers) ---------- */
+  .announce{background:var(--ink); color:#fff; font-size:13px; font-weight:600; letter-spacing:.02em}
+  .announce .wrap{display:flex; justify-content:center; gap:14px 44px; flex-wrap:wrap; padding-top:9px; padding-bottom:9px; text-align:center}
+  .announce span{display:inline-flex; align-items:center; gap:8px}
+  .announce svg{width:16px; height:16px; stroke:var(--yellow); flex:none}
+  .announce b{color:var(--yellow); font-weight:700}
+
+  /* ---------- store header (their existing chrome) ---------- */
+  header.site{position:sticky; top:0; z-index:60; background:#fff; border-bottom:1px solid var(--line); box-shadow:0 2px 14px -10px rgba(25,25,25,.25)}
+  .header-in{display:flex; align-items:center; gap:30px; padding-top:16px; padding-bottom:14px}
+  .wordmark{text-decoration:none; flex:none; line-height:1}
+  .wm-name{font-family:"Archivo",sans-serif; font-size:29px; font-weight:800; letter-spacing:.01em; text-transform:uppercase; white-space:nowrap}
+  .wm-name .r{color:var(--red)}
+  .wm-name .y{color:var(--yellow-deep)}
+  .wm-sub{display:block; margin-top:5px; font-size:10.5px; font-weight:700; letter-spacing:.24em; text-transform:uppercase; color:var(--muted); white-space:nowrap}
+  .wm-sub b{color:var(--red)}
+  .search{flex:1; display:flex; max-width:560px; margin:0 auto}
+  .search input{
+    flex:1; min-width:0; min-height:48px; padding:11px 16px; font-size:15.5px; color:var(--ink);
+    border:1.5px solid var(--line-strong); border-right:none; border-radius:8px 0 0 8px; background:var(--soft);
+  }
+  .search input:focus{outline:none; border-color:var(--ink); background:#fff}
+  .search button{
+    flex:none; width:56px; border:1.5px solid var(--ink); border-radius:0 8px 8px 0;
+    background:var(--ink); display:grid; place-items:center;
+  }
+  .search button svg{width:20px; height:20px; stroke:#fff}
+  .search button:hover{background:#000}
+  .header-icons{display:flex; align-items:center; gap:6px; flex:none}
+  .hicon{
+    display:flex; flex-direction:column; align-items:center; gap:3px; text-decoration:none;
+    font-size:11.5px; font-weight:600; color:var(--ink-soft); padding:7px 10px; border-radius:8px; position:relative;
+  }
+  .hicon svg{width:23px; height:23px; stroke:var(--ink)}
+  .hicon:hover{background:var(--soft)}
+  .hicon .cart-count{
+    position:absolute; top:2px; right:4px; min-width:18px; height:18px; padding:0 5px;
+    background:var(--red); color:#fff; border-radius:999px; font-size:11px; font-weight:700;
+    display:grid; place-items:center;
+  }
+  nav.main{border-top:1px solid var(--line)}
+  nav.main .wrap{display:flex; align-items:center; gap:6px; flex-wrap:wrap; padding-top:8px; padding-bottom:8px}
+  nav.main a{
+    text-decoration:none; font-size:15px; font-weight:600; color:var(--ink-soft);
+    padding:9px 14px; border-radius:8px; white-space:nowrap;
+  }
+  nav.main a:hover{color:var(--ink); background:var(--soft)}
+  nav.main a.nav-new{
+    background:var(--yellow); color:var(--ink); font-weight:800;
+    display:inline-flex; align-items:center; gap:8px; margin-left:auto;
+  }
+  nav.main a.nav-new:hover{background:#FFD02E}
+  .new-badge{
+    background:var(--red); color:#fff; font-size:10px; font-weight:800; letter-spacing:.12em;
+    padding:2.5px 8px; border-radius:999px; text-transform:uppercase; line-height:1.3;
+  }
+
+  /* ---------- store hero strip (their own copy) ---------- */
+  .hero{background:var(--yellow-soft); border-bottom:1px solid #F0E2AC}
+  .hero-in{display:grid; grid-template-columns:1.25fr .75fr; gap:48px; align-items:center; padding-top:54px; padding-bottom:50px}
+  .hero .since{
+    display:inline-flex; align-items:center; gap:9px; background:#fff; border:1.5px solid var(--yellow);
+    border-radius:999px; padding:6px 15px; font-size:12.5px; font-weight:800; letter-spacing:.14em; text-transform:uppercase;
+  }
+  .hero .since i{width:8px; height:8px; border-radius:50%; background:var(--red); flex:none}
+  .hero h1{font-size:clamp(34px,4.4vw,52px); font-weight:800; margin-top:20px; max-width:13em}
+  .hero h1 .hl{color:var(--red)}
+  .hero-sub{margin-top:16px; font-size:17.5px; color:var(--ink-soft); max-width:36em}
+  .hero-sub b{color:var(--ink)}
+  .hero-ctas{display:flex; flex-wrap:wrap; gap:13px; margin-top:28px}
+  .hero-stats{display:grid; grid-template-columns:1fr 1fr; gap:14px}
+  .hstat{background:#fff; border:1px solid #F0E2AC; border-radius:var(--radius); padding:22px 22px 18px}
+  .hstat .num{font-family:"Archivo",sans-serif; font-size:34px; font-weight:800; line-height:1}
+  .hstat .num span{color:var(--red)}
+  .hstat .lbl{margin-top:7px; font-size:12.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted)}
+
+  /* ---------- categories (store tiles) ---------- */
+  .section{padding:64px 0}
+  .sec-head{display:flex; align-items:flex-end; justify-content:space-between; gap:24px; flex-wrap:wrap; margin-bottom:32px}
+  .sec-head h2{font-size:clamp(26px,3vw,34px); font-weight:800}
+  .sec-head .lede{margin-top:9px; color:var(--muted); font-size:16px; max-width:44em}
+  .sec-head .view-all{font-weight:700; font-size:15px; color:var(--red); text-decoration:none; display:inline-flex; align-items:center; gap:7px; padding:8px 0}
+  .sec-head .view-all svg{width:16px; height:16px; stroke:var(--red)}
+  .sec-head .view-all:hover{text-decoration:underline}
+  .cat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:18px}
+  .cat{
+    display:flex; align-items:center; gap:18px; text-decoration:none;
+    border:1.5px solid var(--line); border-radius:var(--radius); padding:22px 22px; background:#fff;
+    transition:border-color .18s ease, box-shadow .18s ease;
+  }
+  .cat:hover{border-color:var(--yellow-deep); box-shadow:var(--shadow-sm)}
+  .cat .icon{width:58px; height:58px; flex:none; border-radius:14px; display:grid; place-items:center; background:var(--yellow-soft)}
+  .cat .icon svg{width:29px; height:29px; stroke:var(--ink)}
+  .cat:nth-child(even) .icon{background:#FDECEC}
+  .cat:nth-child(even) .icon svg{stroke:var(--red-dark)}
+  .cat h3{font-size:18.5px}
+  .cat p{font-size:14px; color:var(--muted); margin-top:3px}
+  .cat .go{margin-left:auto; flex:none; width:36px; height:36px; border-radius:50%; border:1.5px solid var(--line); display:grid; place-items:center}
+  .cat .go svg{width:16px; height:16px; stroke:var(--ink-soft)}
+  .cat:hover .go{background:var(--yellow); border-color:var(--yellow)}
+
+  .perks{border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--soft)}
+  .perks .wrap{display:grid; grid-template-columns:repeat(4,1fr); gap:10px 28px; padding-top:26px; padding-bottom:26px}
+  .perk{display:flex; gap:13px; align-items:flex-start}
+  .perk svg{width:26px; height:26px; stroke:var(--red); flex:none; margin-top:2px}
+  .perk b{display:block; font-size:15px}
+  .perk span{font-size:13.5px; color:var(--muted)}
+
+  /* ---------- the added feature ---------- */
+  .feature-divider{display:flex; align-items:center; gap:20px; padding:56px 0 0}
+  .feature-divider::before,.feature-divider::after{content:""; flex:1; border-top:2px dashed var(--line-strong)}
+  .feature-badge{
+    display:inline-flex; align-items:center; justify-content:center; flex-wrap:wrap; max-width:100%;
+    gap:6px 10px; background:var(--ink); color:#fff;
+    border-radius:999px; padding:10px 20px; font-size:13.5px; font-weight:800; letter-spacing:.1em; text-transform:uppercase; text-align:center;
+  }
+  .feature-badge svg{width:17px; height:17px; stroke:var(--yellow); flex:none}
+  .feature-badge .new-badge{margin-left:2px}
+  .quote-sec{padding:44px 0 76px}
+  .quote-head{max-width:760px; margin-bottom:36px}
+  .quote-head h2{font-size:clamp(29px,3.6vw,40px); font-weight:800}
+  .quote-head h2 .hl{color:var(--red)}
+  .quote-head .lede{margin-top:13px; font-size:17px; color:var(--ink-soft)}
+  .helps{display:flex; flex-wrap:wrap; gap:10px 30px; margin-top:20px}
+  .helps span{display:inline-flex; align-items:center; gap:9px; font-size:15px; font-weight:600}
+  .helps svg{width:19px; height:19px; stroke:var(--green); flex:none}
+
+  .form-shell{display:grid; grid-template-columns:minmax(0,1fr) 368px; gap:24px; align-items:start}
+  .form-card{background:#fff; border:1.5px solid var(--line); border-radius:16px; padding:34px 34px 30px; box-shadow:var(--shadow-sm)}
+  .form-block + .form-block{margin-top:36px; padding-top:32px; border-top:1px solid var(--line)}
+  .fb-head{display:flex; align-items:baseline; gap:13px; margin-bottom:20px}
+  .fb-head .n{
+    width:30px; height:30px; flex:none; align-self:center; border-radius:50%;
+    background:var(--yellow); color:var(--ink); display:grid; place-items:center;
+    font-family:"Archivo",sans-serif; font-weight:800; font-size:15px;
+  }
+  .fb-head h3{font-size:21px}
+  .fb-head .hint{margin-left:auto; font-size:13px; color:var(--muted); text-align:right}
+
+  .buyer-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:12px}
+  .buyer-opt{position:relative}
+  .buyer-opt input{position:absolute; opacity:0; inset:0; cursor:pointer}
+  .buyer-opt label{
+    display:flex; flex-direction:column; align-items:center; gap:8px; text-align:center;
+    padding:18px 10px 15px; border:1.5px solid var(--line-strong); border-radius:var(--radius);
+    background:#fff; font-weight:700; font-size:15px; cursor:pointer; min-height:102px; justify-content:center;
+    transition:border-color .18s ease, background .18s ease;
+  }
+  .buyer-opt label svg{width:27px; height:27px; stroke:var(--ink-soft)}
+  .buyer-opt label small{font-weight:500; font-size:12px; color:var(--muted)}
+  .buyer-opt:hover label{border-color:var(--ink)}
+  .buyer-opt input:checked + label{background:var(--yellow-soft); border-color:var(--yellow-deep); box-shadow:inset 0 0 0 1px var(--yellow-deep)}
+  .buyer-opt input:checked + label svg{stroke:var(--red-dark)}
+  .buyer-opt input:focus-visible + label{outline:3px solid rgba(255,196,0,.6); outline-offset:2px}
+
+  .fields{display:grid; grid-template-columns:1fr 1fr; gap:16px 18px; margin-top:22px}
+  .field{display:flex; flex-direction:column; gap:7px}
+  .field.full{grid-column:1/-1}
+  .field label{font-size:13px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:var(--ink-soft)}
+  .field label .req{color:var(--red)}
+  .field label .opt{color:var(--muted); font-weight:500; text-transform:none; letter-spacing:0}
+  .field input,.field select,.field textarea{
+    width:100%; min-height:50px; padding:12px 15px; border:1.5px solid var(--line-strong);
+    border-radius:9px; background:#fff; color:var(--ink); font-size:15.5px;
+    transition:border-color .18s ease, box-shadow .18s ease; appearance:none;
+  }
+  .field textarea{min-height:84px; resize:vertical; line-height:1.55}
+  .field select{
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' viewBox='0 0 14 9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%233D3D3D' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+    background-repeat:no-repeat; background-position:right 15px center; padding-right:40px;
+  }
+  .field input:focus,.field select:focus,.field textarea:focus{
+    outline:none; border-color:var(--ink); box-shadow:0 0 0 3px rgba(255,196,0,.45);
+  }
+  .field .err{display:none; font-size:13px; color:var(--red-dark); font-weight:600}
+  .field.invalid input,.field.invalid select,.field.invalid textarea{border-color:var(--red); box-shadow:0 0 0 3px rgba(217,35,35,.14)}
+  .field.invalid .err{display:block}
+
+  .chips-label{font-size:13px; font-weight:700; letter-spacing:.04em; text-transform:uppercase; color:var(--ink-soft); margin-bottom:11px}
+  .chips{display:flex; flex-wrap:wrap; gap:9px}
+  .chip{
+    min-height:40px; padding:8px 16px; border-radius:999px; border:1.5px solid var(--line-strong);
+    background:#fff; font-size:14px; font-weight:600; color:var(--ink);
+    display:inline-flex; align-items:center; gap:7px; transition:border-color .18s ease, background .18s ease;
+  }
+  .chip svg{width:14px; height:14px; stroke:var(--red)}
+  .chip:hover{border-color:var(--yellow-deep); background:var(--yellow-soft)}
+  .example-note{
+    display:flex; align-items:center; gap:12px; flex-wrap:wrap; margin-top:22px;
+    background:var(--yellow-soft); border:1px solid #F0E2AC; border-radius:var(--radius); padding:13px 17px; font-size:14px;
+  }
+  .example-note b{font-weight:700}
+  .example-note button{
+    margin-left:auto; min-height:38px; padding:7px 15px; border-radius:8px;
+    border:1.5px solid var(--ink); background:#fff; font-weight:700; font-size:13.5px;
+  }
+  .example-note button:hover{background:var(--ink); color:#fff}
+  .example-note[hidden]{display:none}
+
+  .rows{display:grid; gap:14px; margin-top:18px}
+  .row-card{
+    background:var(--soft); border:1.5px solid var(--line); border-radius:14px; padding:18px 18px 16px;
+    position:relative; transition:border-color .18s ease;
+  }
+  .row-card:focus-within{border-color:var(--yellow-deep); background:#fff}
+  .row-card.invalid{border-color:var(--red)}
+  .row-top{display:grid; grid-template-columns:34px minmax(0,1fr) auto; gap:13px; align-items:center}
+  .row-num{
+    width:34px; height:34px; border-radius:50%; background:var(--ink); color:var(--yellow);
+    display:grid; place-items:center; font-family:"Archivo",sans-serif; font-weight:800; font-size:15px;
+  }
+  .row-item{
+    width:100%; min-height:48px; padding:11px 14px; border:1.5px solid var(--line-strong);
+    border-radius:9px; font-size:16px; font-weight:600; background:#fff; color:var(--ink);
+  }
+  .row-item:focus{outline:none; border-color:var(--ink); box-shadow:0 0 0 3px rgba(255,196,0,.45)}
+  .row-actions{display:flex; gap:7px}
+  .icon-btn{
+    width:44px; height:44px; border-radius:9px; border:1.5px solid var(--line-strong);
+    background:#fff; display:grid; place-items:center; transition:border-color .18s ease, background .18s ease;
+  }
+  .icon-btn svg{width:18px; height:18px; stroke:var(--ink-soft)}
+  .icon-btn:hover{border-color:var(--ink)}
+  .icon-btn.danger:hover{border-color:var(--red); background:#FDECEC}
+  .icon-btn.danger:hover svg{stroke:var(--red)}
+  .row-grid{display:grid; grid-template-columns:1.25fr .62fr .85fr 1.3fr; gap:12px; margin-top:13px; padding-left:47px}
+  .row-grid .field label{font-size:11.5px}
+  .row-grid .field input,.row-grid .field select{min-height:46px; padding:10px 13px; font-size:15px}
+  .row-err{display:none; margin:11px 0 0 47px; font-size:13px; color:var(--red-dark); font-weight:600}
+  .row-card.invalid .row-err{display:block}
+  .row-example-tag{
+    position:absolute; top:-10px; right:16px; background:var(--yellow); color:var(--ink);
+    font-size:10.5px; font-weight:800; letter-spacing:.12em; text-transform:uppercase;
+    padding:3px 10px; border-radius:999px;
+  }
+  .add-row-btn{
+    width:100%; min-height:54px; margin-top:16px; border:1.5px dashed var(--line-strong);
+    border-radius:14px; background:#fff; font-weight:700; font-size:15.5px; color:var(--ink);
+    display:flex; align-items:center; justify-content:center; gap:10px; transition:border-color .18s ease, background .18s ease;
+  }
+  .add-row-btn svg{width:18px; height:18px; stroke:var(--red)}
+  .add-row-btn:hover{border-color:var(--yellow-deep); background:var(--yellow-soft)}
+
+  .paste-box{margin-top:20px; border:1.5px solid var(--line); border-radius:14px; background:#fff; overflow:hidden}
+  .paste-toggle{
+    width:100%; min-height:56px; padding:15px 20px; background:none; border:none; text-align:left;
+    display:flex; align-items:center; gap:12px; font-weight:700; font-size:15.5px; color:var(--ink);
+  }
+  .paste-toggle svg{width:20px; height:20px; stroke:var(--red); flex:none}
+  .paste-toggle .chev{margin-left:auto; transition:transform .25s ease; stroke:var(--muted)}
+  .paste-box.open .paste-toggle .chev{transform:rotate(180deg)}
+  .paste-body{display:none; padding:0 20px 20px}
+  .paste-box.open .paste-body{display:block}
+  .paste-body p{font-size:14px; color:var(--ink-soft); margin-bottom:12px}
+  .paste-body code{background:var(--soft); border:1px solid var(--line); border-radius:6px; padding:1px 7px; font-size:13px}
+  .paste-body textarea{
+    width:100%; min-height:118px; padding:13px 15px; border:1.5px solid var(--line-strong);
+    border-radius:9px; font-size:15px; line-height:1.6; resize:vertical; background:#fff; color:var(--ink);
+  }
+  .paste-body textarea:focus{outline:none; border-color:var(--ink); box-shadow:0 0 0 3px rgba(255,196,0,.45)}
+  .paste-actions{display:flex; align-items:center; gap:14px; margin-top:13px; flex-wrap:wrap}
+  .paste-feedback{font-size:14px; font-weight:600; color:var(--green)}
+  .paste-feedback.warn{color:var(--red-dark)}
+
+  /* summary */
+  .summary{
+    position:sticky; top:158px; background:#fff; border:1.5px solid var(--line);
+    border-top:6px solid var(--yellow); border-radius:16px; padding:28px 26px 24px; box-shadow:var(--shadow-sm);
+  }
+  .summary h3{font-size:22px}
+  .summary .sub{font-size:13.5px; color:var(--muted); margin-top:5px}
+  .sum-stats{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin-top:20px}
+  .sum-stat{background:var(--soft); border:1px solid var(--line); border-radius:var(--radius); padding:15px 17px}
+  .sum-stat .n{font-family:"Archivo",sans-serif; font-size:30px; font-weight:800; line-height:1}
+  .sum-stat .n.breakdown{font-family:"Public Sans",sans-serif; font-weight:700; font-size:15.5px; line-height:1.5; min-height:30px; display:flex; align-items:center}
+  .sum-stat .l{font-size:11.5px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); margin-top:6px}
+  .sum-buyer{margin-top:18px; padding-top:16px; border-top:1px dashed var(--line-strong); display:grid; gap:6px; font-size:14.5px}
+  .sum-buyer .r{display:flex; justify-content:space-between; gap:16px}
+  .sum-buyer .k{color:var(--muted)}
+  .sum-buyer .v{font-weight:600; text-align:right; overflow-wrap:anywhere}
+  .sum-items{margin-top:16px; padding-top:16px; border-top:1px dashed var(--line-strong)}
+  .sum-items .t{font-size:11.5px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); margin-bottom:10px}
+  .sum-items ul{list-style:none; margin:0; padding:0; display:grid; gap:8px; max-height:196px; overflow:auto}
+  .sum-items li{display:flex; justify-content:space-between; gap:14px; font-size:14px}
+  .sum-items li .nm{overflow-wrap:anywhere}
+  .sum-items li .qt{font-weight:700; white-space:nowrap}
+  .sum-items .empty{font-size:14px; color:var(--muted)}
+  .checklist{margin-top:18px; display:grid; gap:8px; font-size:14px}
+  .checklist .c{display:flex; gap:10px; align-items:center; color:var(--muted)}
+  .checklist .c svg{width:18px; height:18px; flex:none; stroke:var(--line-strong)}
+  .checklist .c.done{color:var(--ink); font-weight:600}
+  .checklist .c.done svg{stroke:var(--green)}
+  .sum-actions{display:grid; gap:11px; margin-top:22px}
+  .btn-wa{background:var(--green); color:#fff; width:100%}
+  .btn-wa:hover{background:var(--green-dark)}
+  .btn-wa svg{fill:#fff; stroke:none}
+  .sum-actions .btn{width:100%}
+  .sum-error{
+    display:none; margin-top:16px; background:#FDECEC; border:1px solid #F3B8B8; color:#7E1B1B;
+    border-radius:var(--radius); padding:13px 16px; font-size:14px; font-weight:600;
+  }
+  .sum-error.show{display:block}
+  .sum-success{
+    display:none; margin-top:16px; background:#EAF4EE; border:1px solid #A9D3BC; color:#14532D;
+    border-radius:var(--radius); padding:14px 16px; font-size:14.5px;
+  }
+  .sum-success.show{display:block}
+  .sum-success b{display:block; margin-bottom:3px}
+  .sum-fine{margin-top:16px; font-size:12.5px; color:var(--muted); text-align:center}
+
+  /* ---------- footer (theirs) ---------- */
+  footer{background:var(--ink); color:#D8D8D8}
+  .foot-grid{display:grid; grid-template-columns:1.4fr 1fr 1fr; gap:48px; padding-top:56px; padding-bottom:48px}
+  .foot-brand .wm-name{color:#fff; font-size:26px}
+  .foot-brand .wm-sub{color:#9A9A9A; white-space:normal}
+  .foot-brand p{margin-top:16px; font-size:15px; max-width:27em; color:#B5B5B5}
+  .foot h4{margin:0 0 18px; font-size:12px; font-weight:800; letter-spacing:.22em; text-transform:uppercase; color:var(--yellow)}
+  .foot ul{list-style:none; margin:0; padding:0; display:grid; gap:12px; font-size:15px}
+  .foot a{text-decoration:none; padding:3px 0}
+  .foot a:hover{color:#fff}
+  .foot .contact-line{display:flex; gap:11px; align-items:flex-start}
+  .foot .contact-line svg{width:18px; height:18px; stroke:var(--yellow); flex:none; margin-top:3px}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.14);
+    padding-top:20px; padding-bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    display:flex; justify-content:space-between; gap:14px 28px; flex-wrap:wrap; font-size:13.5px; color:#9A9A9A;
+  }
+  .foot-bottom a{color:#D8D8D8; font-weight:600; text-decoration:none; border-bottom:1.5px solid var(--yellow); padding-bottom:1px}
+  .foot-bottom a:hover{color:#fff}
+
+  .reveal.in{animation:rise .6s ease both}
+  @keyframes rise{from{opacity:0; transform:translateY(16px)} to{opacity:1; transform:none}}
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    .reveal.in{animation:none}
+    *{transition:none !important}
+  }
+
+  /* ---------- responsive ---------- */
+  @media (max-width:1020px){
+    .hero-in{grid-template-columns:1fr; gap:36px}
+    .cat-grid{grid-template-columns:1fr 1fr}
+    .perks .wrap{grid-template-columns:1fr 1fr}
+    .form-shell{grid-template-columns:1fr}
+    .summary{position:static}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:720px){
+    .wrap{padding:0 18px}
+    section{scroll-margin-top:196px}
+    .announce{font-size:12px}
+    .announce .wrap{gap:4px 20px}
+    .announce span{display:block}
+    .announce svg{vertical-align:-3px; margin-right:6px}
+    .announce b{white-space:nowrap}
+    .header-in{flex-wrap:wrap; gap:14px 16px; padding-top:14px}
+    .wm-name{font-size:22px}
+    .wm-sub{font-size:9.5px; letter-spacing:.18em}
+    .header-icons{margin-left:auto}
+    .hicon{padding:6px 8px}
+    .hicon span.lbl{display:none}
+    .search{order:3; flex-basis:100%; max-width:none}
+    nav.main .wrap{gap:2px}
+    nav.main a{padding:8px 10px; font-size:14px}
+    nav.main a.nav-new{margin-left:0}
+    .hero-in{padding-top:38px; padding-bottom:40px}
+    .hero h1{font-size:34px}
+    .hero-ctas .btn{flex:1 1 100%}
+    .hstat{padding:18px}
+    .hstat .num{font-size:28px}
+    .section{padding:48px 0}
+    .cat-grid{grid-template-columns:1fr}
+    .perks .wrap{grid-template-columns:1fr; gap:18px}
+    .feature-divider{padding-top:44px; gap:14px}
+    .feature-badge{font-size:11.5px; padding:9px 15px}
+    .quote-sec{padding-bottom:60px}
+    .form-card{padding:26px 18px 24px; border-radius:14px}
+    .buyer-grid{grid-template-columns:1fr 1fr}
+    .fields{grid-template-columns:1fr}
+    .fb-head{flex-wrap:wrap}
+    .fb-head .hint{margin-left:0; text-align:left; width:100%}
+    .row-grid{grid-template-columns:1fr 1fr; padding-left:0}
+    .row-err{margin-left:0}
+    .summary{padding:24px 18px 20px}
+    .foot-grid{grid-template-columns:minmax(0,1fr); gap:38px; padding-top:46px}
+  }
+</style>
+</head>
+<body>
+<!-- SVG icon set -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-pen" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M17 3a2.8 2.8 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></symbol>
+    <symbol id="i-notebook" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h13a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H5"/><path d="M5 3v18"/><path d="M2.5 7H5M2.5 12H5M2.5 17H5"/><path d="M9 8h6M9 12h6"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="7.5" width="19" height="13" rx="2"/><path d="M8.5 7.5V6a3.5 3.5 0 0 1 7 0v1.5"/><path d="M2.5 13h19"/><path d="M10 13v2h4v-2"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><circle cx="8" cy="9" r="1.15" fill="currentColor" stroke="none"/><circle cx="12.5" cy="6.8" r="1.15" fill="currentColor" stroke="none"/><circle cx="16.5" cy="10" r="1.15" fill="currentColor" stroke="none"/><path d="M12 21.5c-1 0-1.6-.8-1.6-1.7 0-1.2 1.1-1.8 2.6-1.8h2.2a4.3 4.3 0 0 0 4.3-4.3"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 9.5 5L12 13 2.5 8Z"/><path d="m2.5 13 9.5 5 9.5-5"/></symbol>
+    <symbol id="i-gift" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9M12 8v13"/><path d="M12 8s-4.5.2-4.5-2.3C7.5 3.6 10 3 11 4.2 12 5.4 12 8 12 8Zm0 0s4.5.2 4.5-2.3c0-2.1-2.5-2.7-3.5-1.5C12 5.4 12 8 12 8Z"/></symbol>
+    <symbol id="i-school" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V9.5L12 4l7 5.5V21"/><path d="M12 4V2.2M12 2.2h3.4l-1 1.5 1 1.5H12"/><path d="M9.5 21v-5h5v5"/><circle cx="12" cy="11" r="1.6"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10v10h16V10"/><path d="M3 6.5 4.6 3h14.8L21 6.5a3.2 3.2 0 0 1-6.4 0 3.2 3.2 0 0 1-5.2 0A3.2 3.2 0 0 1 3 6.5Z"/><path d="M9.5 20v-5.5h5V20"/></symbol>
+    <symbol id="i-building" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5a1 1 0 0 1 1-1h9a1 1 0 0 1 1 1v16"/><path d="M15 10h4a1 1 0 0 1 1 1v10"/><path d="M2.5 21h19"/><path d="M7.5 8h2M7.5 12h2M7.5 16h2M11.5 8h.01M11.5 12h.01"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4.5 21c1.4-3.6 4.2-5.4 7.5-5.4s6.1 1.8 7.5 5.4"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m20.5 20.5-4.6-4.6"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 3.5h2.2l2.4 12.2a1.8 1.8 0 0 0 1.8 1.4h8.9a1.8 1.8 0 0 0 1.8-1.4L21.5 7H6"/><circle cx="9.5" cy="20.8" r="1.4"/><circle cx="17.8" cy="20.8" r="1.4"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 3h4l1.7 4.5-2.3 1.8a13 13 0 0 0 6.3 6.3l1.8-2.3L21 15v4a2 2 0 0 1-2.2 2A18.5 18.5 0 0 1 3 5.2 2 2 0 0 1 5 3Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21.5S5 15.8 5 9.8a7 7 0 0 1 14 0c0 6-7 11.7-7 11.7Z"/><circle cx="12" cy="9.8" r="2.6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.7 2.6 4 5.8 4 9.5s-1.3 6.9-4 9.5c-2.7-2.6-4-5.8-4-9.5s1.3-6.9 4-9.5Z"/></symbol>
+    <symbol id="i-check-circle" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="m8.2 12.4 2.6 2.6 5-5.6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke-width="2.1" stroke-linecap="round"><path d="M12 4.5v15M4.5 12h15"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.6L19.5 10l-5.6 1.9L12 17.5l-1.9-5.6L4.5 10l5.6-1.4Z"/><path d="M19 16.5l.8 2.2 2.2.8-2.2.8L19 22.5l-.8-2.2-2.2-.8 2.2-.8Z"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6.5h16M9.5 6V4a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v2M6.5 6.5l1 13a1.5 1.5 0 0 0 1.5 1.4h6A1.5 1.5 0 0 0 16.5 19.5l1-13"/><path d="M10 10.5v6M14 10.5v6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="m3.5 6 .9.9L6 5.2M3.5 12l.9.9L6 11.2M3.5 18l.9.9L6 17.2"/></symbol>
+    <symbol id="i-chev" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 9 7 7 7-7"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15M13.5 5.5 20 12l-6.5 6.5"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.8 4.5 5.5v6c0 4.8 3.2 8 7.5 9.7 4.3-1.7 7.5-4.9 7.5-9.7v-6Z"/><path d="m8.8 11.8 2.3 2.3 4.2-4.6"/></symbol>
+    <symbol id="i-truck" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2.5 6h12v11h-12z"/><path d="M14.5 10h3.8l3.2 3.6V17h-7"/><circle cx="6.5" cy="17.8" r="2"/><circle cx="17.5" cy="17.8" r="2"/><path d="M8.5 17.8h7"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 3.5H12L20.5 12a2 2 0 0 1 0 2.8l-5.7 5.7a2 2 0 0 1-2.8 0L3.5 12Z"/><circle cx="8" cy="8" r="1.6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><path d="M12 6.5V12l3.8 2.3"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22h.01c5.46 0 9.9-4.45 9.9-9.91 0-2.65-1.03-5.14-2.9-7.01A9.83 9.83 0 0 0 12.04 2Zm0 18.15h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.25-8.24 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.83c0 4.54-3.7 8.23-8.24 8.23Zm4.52-6.16c-.25-.13-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.16 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.6.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.1-.23-.16-.48-.28Z"/></symbol>
+  </defs>
+</svg>
+
+<!-- ===== Their existing announcement bar ===== -->
+<div class="announce">
+  <div class="wrap">
+    <span><svg aria-hidden="true"><use href="#i-truck"/></svg> Free Delivery Across Pakistan on Orders Above <b>Rs. 5,000</b></span>
+    <span><svg aria-hidden="true"><use href="#i-tag"/></svg> GET <b>5% EXTRA DISCOUNT</b> ON PRE PAYMENT</span>
+  </div>
+</div>
+
+<!-- ===== Their existing store header + nav (one new item: Bulk Quote) ===== -->
+<header class="site">
+  <div class="wrap header-in">
+    <a class="wordmark" href="https://shoukatsons.pk" aria-label="Shoukat Sons — home">
+      <span class="wm-name"><span class="r">Shoukat</span> <span class="y">Sons</span></span>
+      <span class="wm-sub">The Stationery Solution · <b>Since 1951</b></span>
+    </a>
+    <form class="search" action="https://shoukatsons.pk/search" method="get" role="search">
+      <input type="search" name="q" placeholder="Search pens, notebooks, paper…" aria-label="Search the Shoukat Sons store" />
+      <button type="submit" aria-label="Search"><svg aria-hidden="true"><use href="#i-search"/></svg></button>
+    </form>
+    <div class="header-icons">
+      <a class="hicon" href="https://shoukatsons.pk/account"><svg aria-hidden="true"><use href="#i-user"/></svg><span class="lbl">Account</span></a>
+      <a class="hicon" href="https://shoukatsons.pk/cart"><svg aria-hidden="true"><use href="#i-cart"/></svg><span class="lbl">Cart</span><span class="cart-count" aria-label="0 items in cart">0</span></a>
+    </div>
+  </div>
+  <nav class="main" aria-label="Store navigation">
+    <div class="wrap">
+      <a href="https://shoukatsons.pk">Home</a>
+      <a href="#categories">Shop by Category</a>
+      <a href="https://shoukatsons.pk">About Us</a>
+      <a href="#contact">Contact</a>
+      <a class="nav-new" href="#bulk-quote">Bulk Quote <span class="new-badge">New</span></a>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <!-- ===== Their existing hero / about strip ===== -->
+  <div class="hero">
+    <div class="wrap hero-in">
+      <div>
+        <p class="since"><i></i> Serving since 1951 · Urdu Bazaar, Lahore</p>
+        <h1>The <span class="hl">oldest firm</span> of stationery in Pakistan</h1>
+        <p class="hero-sub">For over <b>70 years</b>, Shoukat Sons has supplied writing, school, office and creative essentials — wholesale and retail — from <b>13 Urdu Bazar, Lahore</b>, with more than <b>10,000 stationery articles</b> under one roof.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-red" href="https://shoukatsons.pk">Shop the Store <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-dark" href="#bulk-quote">Bulk Quote <span class="new-badge">New</span></a>
+        </div>
+      </div>
+      <div class="hero-stats" aria-label="Shoukat Sons at a glance">
+        <div class="hstat"><p class="num">70<span>+</span></p><p class="lbl">Years of service</p></div>
+        <div class="hstat"><p class="num">10k<span>+</span></p><p class="lbl">Stationery articles</p></div>
+        <div class="hstat"><p class="num">1951</p><p class="lbl">Serving since</p></div>
+        <div class="hstat"><p class="num">W<span>&amp;</span>R</p><p class="lbl">Wholesale &amp; retail</p></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== Their existing categories ===== -->
+  <section class="section" id="categories">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <div>
+          <h2>Shop by Category</h2>
+          <p class="lede">Writing, school, office and creative essentials — browse the full range on the online store.</p>
+        </div>
+        <a class="view-all" href="https://shoukatsons.pk">Visit shoukatsons.pk <svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="cat-grid reveal">
+        <a class="cat" href="https://shoukatsons.pk/collections/stationery-sets">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-layers"/></svg></span>
+          <span><h3>Stationery Sets</h3><p>Complete sets, ready to gift or issue</p></span>
+          <span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="cat" href="https://shoukatsons.pk">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-pen"/></svg></span>
+          <span><h3>Writing Essentials</h3><p>Pens, pencils, markers &amp; more</p></span>
+          <span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="cat" href="https://shoukatsons.pk">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-notebook"/></svg></span>
+          <span><h3>School Supplies</h3><p>Notebooks, geometry boxes, glue</p></span>
+          <span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="cat" href="https://shoukatsons.pk">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-briefcase"/></svg></span>
+          <span><h3>Office Supplies</h3><p>Paper, files, folders &amp; desk items</p></span>
+          <span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="cat" href="https://shoukatsons.pk">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-palette"/></svg></span>
+          <span><h3>Creative &amp; Art</h3><p>Colours, paints, craft &amp; drawing</p></span>
+          <span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a class="cat" href="https://shoukatsons.pk">
+          <span class="icon"><svg aria-hidden="true"><use href="#i-gift"/></svg></span>
+          <span><h3>Gift Bags &amp; More</h3><p>Gift bags, wrapping &amp; extras</p></span>
+          <span class="go"><svg aria-hidden="true"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <div class="perks">
+    <div class="wrap">
+      <div class="perk"><svg aria-hidden="true"><use href="#i-truck"/></svg><span><b>Free delivery</b><span>Across Pakistan on orders above Rs. 5,000</span></span></div>
+      <div class="perk"><svg aria-hidden="true"><use href="#i-tag"/></svg><span><b>5% extra discount</b><span>On pre payment orders</span></span></div>
+      <div class="perk"><svg aria-hidden="true"><use href="#i-shield"/></svg><span><b>100% original products</b><span>Quality guaranteed, genuine brands</span></span></div>
+      <div class="perk"><svg aria-hidden="true"><use href="#i-clock"/></svg><span><b>Open Mon–Sun</b><span>10 AM – 8 PM, Urdu Bazar Lahore</span></span></div>
+    </div>
+  </div>
+
+  <!-- ===== THE ADDED FEATURE ===== -->
+  <div class="wrap">
+    <div class="feature-divider" aria-hidden="true">
+      <span class="feature-badge"><svg><use href="#i-spark"/></svg> New feature added to your website <span class="new-badge">New</span></span>
+    </div>
+  </div>
+
+  <section class="quote-sec" id="bulk-quote">
+    <div class="wrap">
+      <div class="quote-head reveal">
+        <h2>Bulk Quote — <span class="hl">poori list, ek form</span></h2>
+        <p class="lede">Schools, offices aur retailers apni poori stationery list aur quantities ek hi form mein submit kar dein. Har item alag confirm karne ki zaroorat nahi — quotation jaldi milegi, aur manual follow-up ka waqt bachega.</p>
+        <div class="helps">
+          <span><svg aria-hidden="true"><use href="#i-check-circle"/></svg> Poori list ek hi form mein</span>
+          <span><svg aria-hidden="true"><use href="#i-check-circle"/></svg> Quotation jaldi</span>
+          <span><svg aria-hidden="true"><use href="#i-check-circle"/></svg> Manual follow-up kam</span>
+        </div>
+      </div>
+
+      <div class="form-shell">
+        <form class="form-card" id="quoteForm" novalidate>
+          <!-- buyer type + details -->
+          <div class="form-block">
+            <div class="fb-head"><span class="n">1</span><h3>Who is buying?</h3><span class="hint">Takes under a minute</span></div>
+            <div class="buyer-grid" role="radiogroup" aria-label="Buyer type">
+              <div class="buyer-opt">
+                <input type="radio" name="buyerType" id="bt-school" value="School / College" checked />
+                <label for="bt-school"><svg aria-hidden="true"><use href="#i-school"/></svg>School<small>College &amp; institute</small></label>
+              </div>
+              <div class="buyer-opt">
+                <input type="radio" name="buyerType" id="bt-office" value="Office / Business" />
+                <label for="bt-office"><svg aria-hidden="true"><use href="#i-building"/></svg>Office<small>Business &amp; corporate</small></label>
+              </div>
+              <div class="buyer-opt">
+                <input type="radio" name="buyerType" id="bt-retailer" value="Retailer / Reseller" />
+                <label for="bt-retailer"><svg aria-hidden="true"><use href="#i-store"/></svg>Retailer<small>Shop &amp; reseller</small></label>
+              </div>
+              <div class="buyer-opt">
+                <input type="radio" name="buyerType" id="bt-other" value="Other" />
+                <label for="bt-other"><svg aria-hidden="true"><use href="#i-user"/></svg>Other<small>Individual / event</small></label>
+              </div>
+            </div>
+
+            <div class="fields">
+              <div class="field" id="f-org">
+                <label for="orgName">Organization name <span class="req">*</span></label>
+                <input id="orgName" type="text" autocomplete="organization" placeholder="e.g. City Grammar School" />
+                <p class="err">Please add your organization or shop name.</p>
+              </div>
+              <div class="field" id="f-contact">
+                <label for="contactName">Contact person <span class="req">*</span></label>
+                <input id="contactName" type="text" autocomplete="name" placeholder="e.g. Ahmed Raza" />
+                <p class="err">Who should the team ask for?</p>
+              </div>
+              <div class="field" id="f-phone">
+                <label for="phone">Phone / WhatsApp <span class="req">*</span></label>
+                <input id="phone" type="tel" autocomplete="tel" inputmode="tel" placeholder="e.g. 0300 1234567" />
+                <p class="err">Add a valid phone number so the quote can reach you.</p>
+              </div>
+              <div class="field" id="f-email">
+                <label for="email">Email <span class="opt">(optional)</span></label>
+                <input id="email" type="email" autocomplete="email" placeholder="you@organization.pk" />
+                <p class="err">That email does not look complete.</p>
+              </div>
+              <div class="field">
+                <label for="city">Delivery city</label>
+                <input id="city" type="text" autocomplete="address-level2" placeholder="e.g. Lahore" />
+              </div>
+              <div class="field">
+                <label for="neededBy">Needed by <span class="opt">(optional)</span></label>
+                <input id="neededBy" type="date" />
+              </div>
+              <div class="field full">
+                <label for="notes">Notes <span class="opt">(optional)</span></label>
+                <textarea id="notes" placeholder="Anything the team should know — preferred brands, delivery instructions, budget range…"></textarea>
+              </div>
+            </div>
+          </div>
+
+          <!-- items -->
+          <div class="form-block">
+            <div class="fb-head"><span class="n">2</span><h3>Your stationery list</h3><span class="hint">Every item, one form</span></div>
+
+            <p class="chips-label">Quick add — common items</p>
+            <div class="chips" id="chips"></div>
+
+            <div class="example-note" id="exampleNote">
+              <span><b>Example rows</b> are loaded so you can see how it works — edit them, or clear and start with your own list.</span>
+              <button type="button" id="clearExamples">Clear examples</button>
+            </div>
+
+            <div class="rows" id="rows"></div>
+
+            <button type="button" class="add-row-btn" id="addRow"><svg aria-hidden="true"><use href="#i-plus"/></svg> Add another item</button>
+
+            <div class="paste-box" id="pasteBox">
+              <button type="button" class="paste-toggle" id="pasteToggle" aria-expanded="false">
+                <svg aria-hidden="true"><use href="#i-list"/></svg>
+                Already have a list? Paste it here
+                <svg class="chev" aria-hidden="true"><use href="#i-chev"/></svg>
+              </button>
+              <div class="paste-body">
+                <p>One item per line. Add a quantity with <code>x 50</code>, <code>- 50</code> or <code>, 50</code> — for example <code>Ballpoint pens blue x 50</code>. Each line becomes a row you can adjust.</p>
+                <textarea id="pasteText" placeholder="A4 paper 70gsm x 20&#10;Ruled notebooks x 500&#10;Geometry boxes - 120&#10;Glue sticks, 60"></textarea>
+                <div class="paste-actions">
+                  <button type="button" class="btn btn-dark btn-sm" id="pasteConvert">Convert to rows</button>
+                  <span class="paste-feedback" id="pasteFeedback" role="status"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </form>
+
+        <!-- summary -->
+        <aside class="summary" aria-label="Your quote request summary">
+          <h3>Your request</h3>
+          <p class="sub">Updates live as you build the list.</p>
+          <div class="sum-stats">
+            <div class="sum-stat"><p class="n" id="sumLineItems">0</p><p class="l">Line items</p></div>
+            <div class="sum-stat"><p class="n breakdown" id="sumQtyBreakdown">—</p><p class="l">Quantities by unit</p></div>
+          </div>
+          <div class="sum-buyer">
+            <div class="r"><span class="k">Buyer type</span><span class="v" id="sumBuyer">School / College</span></div>
+            <div class="r"><span class="k">Organization</span><span class="v" id="sumOrg">—</span></div>
+            <div class="r"><span class="k">Contact</span><span class="v" id="sumContact">—</span></div>
+            <div class="r"><span class="k">Delivery city</span><span class="v" id="sumCity">—</span></div>
+          </div>
+          <div class="sum-items">
+            <p class="t">On the list</p>
+            <ul id="sumItemList"></ul>
+            <p class="empty" id="sumEmpty" hidden>No items yet — add your first item to begin.</p>
+          </div>
+          <div class="checklist">
+            <p class="c" id="chkDetails"><svg aria-hidden="true"><use href="#i-check-circle"/></svg> Organization &amp; contact added</p>
+            <p class="c" id="chkPhone"><svg aria-hidden="true"><use href="#i-check-circle"/></svg> Phone / WhatsApp added</p>
+            <p class="c" id="chkItems"><svg aria-hidden="true"><use href="#i-check-circle"/></svg> At least one item with quantity</p>
+          </div>
+          <div class="sum-error" id="sumError" role="alert"></div>
+          <div class="sum-success" id="sumSuccess" role="status"></div>
+          <div class="sum-actions">
+            <button type="button" class="btn btn-wa" id="sendWhatsApp"><svg aria-hidden="true"><use href="#i-wa"/></svg> Send Quote Request on WhatsApp</button>
+            <button type="button" class="btn btn-outline" id="sendEmail"><svg aria-hidden="true"><use href="#i-mail"/></svg> Send by Email</button>
+            <button type="button" class="btn btn-outline" id="copyRequest"><svg aria-hidden="true"><use href="#i-copy"/></svg> Copy request</button>
+          </div>
+          <p class="sum-fine">Goes directly to Shoukat Sons · 0321 9411601 · info@shoukatsons.pk<br/>No payment is taken on this page.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ===== Their footer ===== -->
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot foot-brand">
+        <p class="wm-name"><span style="color:#FF6B6B">Shoukat</span> <span style="color:var(--yellow)">Sons</span></p>
+        <p class="wm-sub">The Stationery Solution · Since 1951</p>
+        <p>The oldest firm of stationery in Pakistan — wholesale and retail writing, school, office and creative essentials, from Urdu Bazar Lahore to all of Pakistan.</p>
+      </div>
+      <div class="foot">
+        <h4>Contact</h4>
+        <ul>
+          <li class="contact-line"><svg aria-hidden="true"><use href="#i-pin"/></svg><span>13 Urdu Bazar, Lahore, Pakistan</span></li>
+          <li class="contact-line"><svg aria-hidden="true"><use href="#i-phone"/></svg><a href="tel:+923219411601">03219411601</a></li>
+          <li class="contact-line"><svg aria-hidden="true"><use href="#i-mail"/></svg><a href="mailto:info@shoukatsons.pk">info@shoukatsons.pk</a></li>
+          <li class="contact-line"><svg aria-hidden="true"><use href="#i-clock"/></svg><span>Mon–Sun · 10 AM – 8 PM</span></li>
+          <li class="contact-line"><svg aria-hidden="true"><use href="#i-globe"/></svg><a href="https://shoukatsons.pk" target="_blank" rel="noopener">www.shoukatsons.pk</a></li>
+        </ul>
+      </div>
+      <div class="foot">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="https://shoukatsons.pk">Home</a></li>
+          <li><a href="#categories">Shop by Category</a></li>
+          <li><a href="https://shoukatsons.pk">About Us</a></li>
+          <li><a href="#bulk-quote">Bulk Quote</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© Shoukat Sons · Since 1951 · 13 Urdu Bazar, Lahore</span>
+      <span>Free sample by <a href="https://datanest-studio.web.app" target="_blank" rel="noopener">DataNest Studio</a> — your existing store, with the Bulk Quote feature added.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  "use strict";
+  var CATEGORIES = ["Writing Essentials","School Supplies","Office Supplies","Creative & Art","Other"];
+  var UNITS = ["pcs","packs","dozen","cartons","reams","boxes"];
+  var QUICK = [
+    {name:"A4 Paper", cat:"Office Supplies", unit:"cartons"},
+    {name:"Ruled Notebooks", cat:"School Supplies", unit:"pcs"},
+    {name:"Ballpoint Pens", cat:"Writing Essentials", unit:"dozen"},
+    {name:"Pencils", cat:"Writing Essentials", unit:"dozen"},
+    {name:"Files & Folders", cat:"Office Supplies", unit:"packs"},
+    {name:"Whiteboard Markers", cat:"Writing Essentials", unit:"dozen"},
+    {name:"Stapler Pins", cat:"Office Supplies", unit:"packs"},
+    {name:"Glue Sticks", cat:"School Supplies", unit:"pcs"},
+    {name:"Geometry Boxes", cat:"School Supplies", unit:"pcs"},
+    {name:"Registers", cat:"Office Supplies", unit:"pcs"}
+  ];
+  var EXAMPLES = [
+    {name:"A4 Paper 70gsm", cat:"Office Supplies", qty:20, unit:"cartons", spec:"White — printing & photocopy"},
+    {name:"Ballpoint Pens — Blue", cat:"Writing Essentials", qty:50, unit:"dozen", spec:""},
+    {name:"Ruled Notebooks", cat:"School Supplies", qty:500, unit:"pcs", spec:"200 pages"}
+  ];
+
+  var rowsEl = document.getElementById("rows");
+  var chipsEl = document.getElementById("chips");
+  var exampleNote = document.getElementById("exampleNote");
+
+  function esc(s){
+    return String(s == null ? "" : s)
+      .replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;")
+      .replace(/"/g,"&quot;").replace(/'/g,"&#39;");
+  }
+  function options(list, selected){
+    return list.map(function(v){
+      return '<option value="'+esc(v)+'"'+(v===selected?" selected":"")+">"+esc(v)+"</option>";
+    }).join("");
+  }
+
+  function createRow(data, isExample){
+    data = data || {};
+    var card = document.createElement("div");
+    card.className = "row-card";
+    if (isExample) card.dataset.example = "1";
+    card.innerHTML =
+      (isExample ? '<span class="row-example-tag">Example</span>' : "") +
+      '<div class="row-top">' +
+        '<span class="row-num" aria-hidden="true">1</span>' +
+        '<input class="row-item" type="text" placeholder="Item name — e.g. A4 Paper 70gsm" aria-label="Item name" value="'+esc(data.name||"")+'" />' +
+        '<div class="row-actions">' +
+          '<button type="button" class="icon-btn dup" title="Duplicate this row" aria-label="Duplicate this row"><svg aria-hidden="true"><use href="#i-copy"/></svg></button>' +
+          '<button type="button" class="icon-btn danger del" title="Remove this row" aria-label="Remove this row"><svg aria-hidden="true"><use href="#i-trash"/></svg></button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="row-grid">' +
+        '<div class="field"><label>Category</label><select class="row-cat" aria-label="Category">'+options(CATEGORIES, data.cat||"Other")+'</select></div>' +
+        '<div class="field"><label>Quantity</label><input class="row-qty" type="number" min="1" step="1" inputmode="numeric" placeholder="0" aria-label="Quantity" value="'+esc(data.qty==null?"":data.qty)+'" /></div>' +
+        '<div class="field"><label>Unit</label><select class="row-unit" aria-label="Unit">'+options(UNITS, data.unit||"pcs")+'</select></div>' +
+        '<div class="field"><label>Brand / spec <span class="opt">(optional)</span></label><input class="row-spec" type="text" placeholder="e.g. Blue ink, 200 pages" aria-label="Brand or specification note" value="'+esc(data.spec||"")+'" /></div>' +
+      '</div>' +
+      '<p class="row-err">Add an item name and a quantity above zero — or remove this row.</p>';
+    return card;
+  }
+
+  function rowData(card){
+    return {
+      name: card.querySelector(".row-item").value.trim(),
+      cat: card.querySelector(".row-cat").value,
+      qty: parseFloat(card.querySelector(".row-qty").value),
+      unit: card.querySelector(".row-unit").value,
+      spec: card.querySelector(".row-spec").value.trim(),
+      example: card.dataset.example === "1"
+    };
+  }
+  function allRows(){ return Array.prototype.slice.call(rowsEl.querySelectorAll(".row-card")); }
+  function validItems(){
+    return allRows().map(rowData).filter(function(d){ return d.name && d.qty > 0; });
+  }
+
+  function renumber(){
+    allRows().forEach(function(card, i){
+      card.querySelector(".row-num").textContent = i + 1;
+    });
+  }
+  function refreshExampleNote(){
+    var any = allRows().some(function(c){ return c.dataset.example === "1"; });
+    exampleNote.hidden = !any;
+  }
+  function addRow(data, isExample, focus){
+    var card = createRow(data, isExample);
+    rowsEl.appendChild(card);
+    renumber(); refreshExampleNote(); updateSummary();
+    if (focus) card.querySelector(".row-item").focus();
+    return card;
+  }
+
+  /* quick-add chips */
+  QUICK.forEach(function(q){
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "chip";
+    b.innerHTML = '<svg aria-hidden="true"><use href="#i-plus"/></svg>' + esc(q.name);
+    b.addEventListener("click", function(){
+      var card = addRow({name:q.name, cat:q.cat, unit:q.unit, qty:""}, false, false);
+      card.querySelector(".row-qty").focus();
+      card.scrollIntoView({behavior:"smooth", block:"center"});
+    });
+    chipsEl.appendChild(b);
+  });
+
+  document.getElementById("addRow").addEventListener("click", function(){
+    addRow({}, false, true);
+  });
+
+  document.getElementById("clearExamples").addEventListener("click", function(){
+    allRows().forEach(function(c){ if (c.dataset.example === "1") c.remove(); });
+    if (!allRows().length) addRow({}, false, false);
+    renumber(); refreshExampleNote(); updateSummary();
+  });
+
+  rowsEl.addEventListener("click", function(e){
+    var dup = e.target.closest(".dup");
+    var del = e.target.closest(".del");
+    if (dup){
+      var card = dup.closest(".row-card");
+      var copy = createRow(rowData(card), false);
+      card.after(copy);
+      renumber(); updateSummary();
+      copy.querySelector(".row-qty").focus();
+      copy.querySelector(".row-qty").select();
+    }
+    if (del){
+      var dcard = del.closest(".row-card");
+      dcard.remove();
+      if (!allRows().length) addRow({}, false, false);
+      renumber(); refreshExampleNote(); updateSummary();
+    }
+  });
+
+  rowsEl.addEventListener("input", function(e){
+    var card = e.target.closest(".row-card");
+    if (card){
+      card.classList.remove("invalid");
+      if (card.dataset.example === "1"){
+        delete card.dataset.example;
+        var tag = card.querySelector(".row-example-tag");
+        if (tag) tag.remove();
+        refreshExampleNote();
+      }
+    }
+    updateSummary();
+  });
+  rowsEl.addEventListener("change", updateSummary);
+
+  /* paste-your-list */
+  var pasteBox = document.getElementById("pasteBox");
+  var pasteToggle = document.getElementById("pasteToggle");
+  pasteToggle.addEventListener("click", function(){
+    var open = pasteBox.classList.toggle("open");
+    pasteToggle.setAttribute("aria-expanded", open ? "true" : "false");
+    if (open) document.getElementById("pasteText").focus();
+  });
+
+  var UNIT_WORDS = {
+    pc:"pcs", pcs:"pcs", piece:"pcs", pieces:"pcs",
+    pack:"packs", packs:"packs", pkt:"packs",
+    dozen:"dozen", doz:"dozen",
+    carton:"cartons", cartons:"cartons", ctn:"cartons",
+    ream:"reams", reams:"reams",
+    box:"boxes", boxes:"boxes"
+  };
+  function parseLine(line){
+    var s = line.trim().replace(/^[-•*]\s*/,"").replace(/^\d+\s*[.)]\s*/,"").trim();
+    if (!s) return null;
+    var m, qty = null, unit = "pcs", name = s;
+    function takeUnit(word){
+      if (word && UNIT_WORDS[word.toLowerCase()]) unit = UNIT_WORDS[word.toLowerCase()];
+    }
+    if ((m = s.match(/^(.*?)\s*[x×]\s*(\d+(?:\.\d+)?)\s*([a-zA-Z]+)?\s*$/))){
+      name = m[1]; qty = parseFloat(m[2]); takeUnit(m[3]);
+    } else if ((m = s.match(/^(.*?)\s*[-–,]\s*(\d+(?:\.\d+)?)\s*([a-zA-Z]+)?\s*$/)) && m[1].trim()){
+      name = m[1]; qty = parseFloat(m[2]); takeUnit(m[3]);
+    } else if ((m = s.match(/^(.*?)\s*\((\d+(?:\.\d+)?)\s*([a-zA-Z]+)?\)\s*$/))){
+      name = m[1]; qty = parseFloat(m[2]); takeUnit(m[3]);
+    } else if ((m = s.match(/^(\d+(?:\.\d+)?)\s*(?:[x×]\s*)?([a-zA-Z]+)?\s+(.+)$/)) && (m[2] ? UNIT_WORDS[m[2].toLowerCase()] : true)){
+      qty = parseFloat(m[1]); takeUnit(m[2]); name = m[3];
+    }
+    name = name.replace(/[\s\-–,]+$/,"").trim();
+    if (!name) return null;
+    return {name:name, qty:(qty && qty > 0 ? qty : 1), unit:unit, cat:"Other", spec:""};
+  }
+
+  document.getElementById("pasteConvert").addEventListener("click", function(){
+    var ta = document.getElementById("pasteText");
+    var feedback = document.getElementById("pasteFeedback");
+    var items = ta.value.split(/\r?\n/).map(parseLine).filter(Boolean);
+    if (!items.length){
+      feedback.textContent = "Paste at least one item line first.";
+      feedback.className = "paste-feedback warn";
+      ta.focus();
+      return;
+    }
+    /* untouched examples / a single blank row make way for the real list */
+    var existing = allRows();
+    var onlyPlaceholders = existing.every(function(c){
+      var d = rowData(c);
+      return c.dataset.example === "1" || (!d.name && !(d.qty > 0));
+    });
+    if (onlyPlaceholders) existing.forEach(function(c){ c.remove(); });
+    items.forEach(function(it){ rowsEl.appendChild(createRow(it, false)); });
+    renumber(); refreshExampleNote(); updateSummary();
+    ta.value = "";
+    feedback.textContent = "Added " + items.length + (items.length === 1 ? " item" : " items") + " to your list — check quantities and categories above.";
+    feedback.className = "paste-feedback";
+    rowsEl.scrollIntoView({behavior:"smooth", block:"start"});
+  });
+
+  /* buyer details */
+  var els = {
+    org: document.getElementById("orgName"),
+    contact: document.getElementById("contactName"),
+    phone: document.getElementById("phone"),
+    email: document.getElementById("email"),
+    city: document.getElementById("city"),
+    neededBy: document.getElementById("neededBy"),
+    notes: document.getElementById("notes")
+  };
+  function buyerType(){
+    var r = document.querySelector('input[name="buyerType"]:checked');
+    return r ? r.value : "Other";
+  }
+  function phoneOk(){
+    var digits = els.phone.value.replace(/\D/g,"");
+    return digits.length >= 10 && digits.length <= 15;
+  }
+  function emailOk(){
+    var v = els.email.value.trim();
+    return !v || /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  }
+
+  /* summary */
+  function fmtQty(n){
+    return (Math.round(n * 100) / 100).toLocaleString("en-PK");
+  }
+  function updateSummary(){
+    var items = validItems();
+    var named = allRows().map(rowData).filter(function(d){ return d.name; });
+    document.getElementById("sumLineItems").textContent = items.length;
+    var byUnit = UNITS.map(function(u){
+      var t = items.filter(function(d){ return d.unit === u; })
+                   .reduce(function(s,d){ return s + d.qty; }, 0);
+      return t > 0 ? fmtQty(t) + " " + u : null;
+    }).filter(Boolean);
+    document.getElementById("sumQtyBreakdown").textContent = byUnit.length ? byUnit.join(" · ") : "—";
+    document.getElementById("sumBuyer").textContent = buyerType();
+    document.getElementById("sumOrg").textContent = els.org.value.trim() || "—";
+    document.getElementById("sumContact").textContent = els.contact.value.trim() || "—";
+    document.getElementById("sumCity").textContent = els.city.value.trim() || "—";
+
+    var list = document.getElementById("sumItemList");
+    var empty = document.getElementById("sumEmpty");
+    list.innerHTML = named.map(function(d){
+      var q = d.qty > 0 ? fmtQty(d.qty) + " " + d.unit : "qty?";
+      return "<li><span class=\"nm\">" + esc(d.name) + "</span><span class=\"qt\">" + esc(q) + "</span></li>";
+    }).join("");
+    empty.hidden = named.length > 0;
+
+    document.getElementById("chkDetails").classList.toggle("done", !!(els.org.value.trim() && els.contact.value.trim()));
+    document.getElementById("chkPhone").classList.toggle("done", phoneOk());
+    document.getElementById("chkItems").classList.toggle("done", items.length > 0);
+  }
+  Object.keys(els).forEach(function(k){
+    els[k].addEventListener("input", function(){
+      var wrap = els[k].closest(".field");
+      if (wrap) wrap.classList.remove("invalid");
+      updateSummary();
+    });
+  });
+  document.querySelectorAll('input[name="buyerType"]').forEach(function(r){
+    r.addEventListener("change", updateSummary);
+  });
+  document.getElementById("quoteForm").addEventListener("submit", function(e){ e.preventDefault(); });
+
+  /* validation */
+  function setInvalid(id, bad){
+    document.getElementById(id).classList.toggle("invalid", !!bad);
+  }
+  function validate(){
+    var errors = [], firstEl = null;
+    var orgBad = !els.org.value.trim();
+    var contactBad = !els.contact.value.trim();
+    var phoneBad = !phoneOk();
+    var emailBad = !emailOk();
+    setInvalid("f-org", orgBad);
+    setInvalid("f-contact", contactBad);
+    setInvalid("f-phone", phoneBad);
+    setInvalid("f-email", emailBad);
+    if (orgBad){ errors.push("organization name"); firstEl = firstEl || els.org; }
+    if (contactBad){ errors.push("contact person"); firstEl = firstEl || els.contact; }
+    if (phoneBad){ errors.push("a valid phone / WhatsApp number"); firstEl = firstEl || els.phone; }
+    if (emailBad){ errors.push("a complete email address (or leave it blank)"); firstEl = firstEl || els.email; }
+
+    var partial = [];
+    allRows().forEach(function(card){
+      var d = rowData(card);
+      var isPartial = (d.name && !(d.qty > 0)) || (!d.name && d.qty > 0);
+      card.classList.toggle("invalid", isPartial);
+      if (isPartial) partial.push(card);
+    });
+    if (partial.length){
+      errors.push("quantity for every named item (or remove incomplete rows)");
+      firstEl = firstEl || partial[0].querySelector(".row-item");
+    }
+    if (!validItems().length){
+      errors.push("at least one item with quantity");
+      if (!firstEl){
+        var firstRow = rowsEl.querySelector(".row-card");
+        if (firstRow){ firstRow.classList.add("invalid"); firstEl = firstRow.querySelector(".row-item"); }
+      }
+    }
+    return {ok: errors.length === 0, errors: errors, firstEl: firstEl};
+  }
+
+  /* message building */
+  function neededByText(){
+    if (!els.neededBy.value) return "";
+    var d = new Date(els.neededBy.value + "T00:00:00");
+    if (isNaN(d)) return els.neededBy.value;
+    return d.toLocaleDateString("en-GB", {day:"numeric", month:"long", year:"numeric"});
+  }
+  function buildMessage(bold){
+    var B = bold ? "*" : "";
+    var items = validItems();
+    var lines = [];
+    lines.push(B + "Bulk Quote Request — Shoukat Sons" + B);
+    lines.push("");
+    lines.push(B + "Buyer type:" + B + " " + buyerType());
+    lines.push(B + "Organization:" + B + " " + els.org.value.trim());
+    lines.push(B + "Contact person:" + B + " " + els.contact.value.trim());
+    lines.push(B + "Phone / WhatsApp:" + B + " " + els.phone.value.trim());
+    if (els.email.value.trim()) lines.push(B + "Email:" + B + " " + els.email.value.trim());
+    if (els.city.value.trim()) lines.push(B + "Delivery city:" + B + " " + els.city.value.trim());
+    if (neededByText()) lines.push(B + "Needed by:" + B + " " + neededByText());
+    lines.push("");
+    lines.push(B + "Stationery list (" + items.length + (items.length === 1 ? " item" : " items") + "):" + B);
+    items.forEach(function(d, i){
+      var line = (i + 1) + ". " + d.name + " — " + fmtQty(d.qty) + " " + d.unit + " (" + d.cat + ")";
+      if (d.spec) line += " [" + d.spec + "]";
+      lines.push(line);
+    });
+    if (els.notes.value.trim()){
+      lines.push("");
+      lines.push(B + "Notes:" + B + " " + els.notes.value.trim());
+    }
+    lines.push("");
+    lines.push("Please share pricing and availability for the complete list. Thank you.");
+    return lines.join("\n");
+  }
+
+  var sumError = document.getElementById("sumError");
+  var sumSuccess = document.getElementById("sumSuccess");
+  function guard(){
+    sumSuccess.className = "sum-success";
+    var v = validate();
+    if (!v.ok){
+      sumError.textContent = "Almost there — please add " + v.errors.join(", ") + ".";
+      sumError.className = "sum-error show";
+      if (v.firstEl){
+        v.firstEl.scrollIntoView({behavior:"smooth", block:"center"});
+        setTimeout(function(){ v.firstEl.focus({preventScroll:true}); }, 350);
+      }
+      return false;
+    }
+    sumError.className = "sum-error";
+    return true;
+  }
+  function showSuccess(title, body){
+    sumSuccess.innerHTML = "<b>" + esc(title) + "</b>" + esc(body);
+    sumSuccess.className = "sum-success show";
+    sumSuccess.scrollIntoView({behavior:"smooth", block:"center"});
+  }
+
+  document.getElementById("sendWhatsApp").addEventListener("click", function(){
+    if (!guard()) return;
+    var url = "https://wa.me/923219411601?text=" + encodeURIComponent(buildMessage(true));
+    window.open(url, "_blank", "noopener");
+    showSuccess("Your request is ready in WhatsApp.", "Press send there and the Shoukat Sons team receives your complete list — one message, everything included.");
+  });
+  document.getElementById("sendEmail").addEventListener("click", function(){
+    if (!guard()) return;
+    var subject = "Bulk Quote Request — " + els.org.value.trim() + " (" + validItems().length + " items)";
+    var a = document.createElement("a");
+    a.href = "mailto:info@shoukatsons.pk?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(buildMessage(false));
+    document.body.appendChild(a); a.click(); a.remove();
+    showSuccess("Your email draft is ready.", "It is addressed to info@shoukatsons.pk with the full list included — just press send in your mail app.");
+  });
+  document.getElementById("copyRequest").addEventListener("click", function(){
+    if (!guard()) return;
+    var text = buildMessage(false);
+    function done(){ showSuccess("Request copied.", "Paste it into WhatsApp, email or any message to Shoukat Sons — the formatting travels with it."); }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(done, function(){ fallback(); });
+    } else fallback();
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.style.position = "fixed"; ta.style.opacity = "0";
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand("copy"); done(); }
+      catch(e){ showSuccess("Copy did not work here.", "Use the WhatsApp or Email button instead — both carry the same complete request."); }
+      ta.remove();
+    }
+  });
+
+  /* init */
+  EXAMPLES.forEach(function(ex){ rowsEl.appendChild(createRow(ex, true)); });
+  renumber(); refreshExampleNote(); updateSummary();
+
+  /* reveal on scroll */
+  var revealEls = document.querySelectorAll(".reveal");
+  if ("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if (en.isIntersecting){ en.target.classList.add("in"); io.unobserve(en.target); }
+      });
+    }, {threshold: 0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add("in"); });
+  }
+})();
+</script>
+</body>
+</html>
